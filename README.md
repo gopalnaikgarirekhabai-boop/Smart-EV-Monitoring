@@ -52,3 +52,14 @@ Simulation-based prototype under development.
 - GPS-based vehicle tracking
 - Improved battery monitoring
 - Mobile notification integration
+- ## Project Screenshots
+
+### Circuit Diagram
+![Circuit](circuit.png)
+
+### Serial Monitor Output
+![Output](output.png)
+## Live Simulation
+
+[View Wokwi Simulation](https://wokwi.com/projects/481594063761440769)
+
